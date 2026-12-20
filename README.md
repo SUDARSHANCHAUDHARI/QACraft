@@ -1,5 +1,7 @@
 # QACraft
 
+**Live:** https://qacraft-qa.sudarshantechlabs.com
+
 Reusable AI skills, safe installation lifecycle, and deterministic behavior evaluations for everyday software QA work.
 
 QACraft 1.4.1 includes:
