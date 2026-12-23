@@ -2,6 +2,14 @@
 
 All notable QACraft changes are documented here.
 
+## 1.4.2 — 2026-12-11
+
+GitHub release only. The skills and CLI are the same as 1.4.1, which remains the current PyPI version.
+
+### Fixed
+
+- Release workflows pass inputs through environment variables, and the build tool version is pinned.
+
 ## 1.4.1 — 2026-07-23
 
 ### Fixed
